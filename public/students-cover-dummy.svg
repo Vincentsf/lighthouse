@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc">
+  <title id="title">Graduates Cover Placeholder</title>
+  <desc id="desc">Illustration of graduates in a classroom as a dummy cover photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="desk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#bg)" />
+  <circle cx="220" cy="130" r="120" fill="#38bdf8" opacity="0.16" />
+  <circle cx="1420" cy="100" r="170" fill="#fbbf24" opacity="0.14" />
+  <circle cx="840" cy="80" r="90" fill="#ffffff" opacity="0.08" />
+
+  <rect x="160" y="190" width="1280" height="260" rx="22" fill="#0b1220" opacity="0.4" />
+  <rect x="180" y="210" width="1240" height="220" rx="18" fill="#e2e8f0" opacity="0.08" />
+
+  <rect x="0" y="540" width="1600" height="160" fill="url(#desk)" opacity="0.95" />
+
+  <g opacity="0.98">
+    <circle cx="420" cy="330" r="50" fill="#f8fafc" />
+    <rect x="360" y="385" width="120" height="128" rx="26" fill="#1e293b" />
+
+    <circle cx="620" cy="322" r="46" fill="#f1f5f9" />
+    <rect x="566" y="372" width="108" height="136" rx="25" fill="#334155" />
+
+    <circle cx="800" cy="330" r="50" fill="#f8fafc" />
+    <rect x="738" y="388" width="124" height="130" rx="28" fill="#1e293b" />
+
+    <circle cx="990" cy="324" r="47" fill="#f8fafc" />
+    <rect x="936" y="378" width="108" height="134" rx="25" fill="#334155" />
+
+    <circle cx="1180" cy="332" r="49" fill="#f1f5f9" />
+    <rect x="1120" y="388" width="120" height="130" rx="26" fill="#1e293b" />
+  </g>
+
+  <rect x="300" y="465" width="1000" height="28" rx="14" fill="#f8fafc" opacity="0.24" />
+  <text x="800" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" fill="#f8fafc" opacity="0.92">
+    Graduate Community Cover
+  </text>
+</svg>
